@@ -80,7 +80,7 @@ Before running any project:
 2. Install required dependencies:
    ```bash
    pip install boto3 botocore
-````
+```
 
 3. Configure your AWS credentials:
 
