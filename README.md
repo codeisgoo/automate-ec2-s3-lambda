@@ -78,9 +78,10 @@ These projects will be added gradually as part of this learning series:
 Before running any project:
 1. Install Python 3.8+  
 2. Install required dependencies:
-   ```bash
-   pip install boto3 botocore
-```
+
+    ```bash
+    pip install boto3 botocore
+    ```
 
 3. Configure your AWS credentials:
 
@@ -135,10 +136,10 @@ Through these projects, I aim to:
 
 **Pravesh Sudha**
 DevOps Engineer | AWS Community Builder | Open Source Contributor
-🌐 [https://praveshsudha.com](https://praveshsudha.com)
-📝 [https://blog.praveshsudha.com](https://blog.praveshsudha.com)
-🐦 [https://twitter.com/praveshstwt](https://x.com/praveshstwt)
-💼 [https://linkedin.com/in/pravesh-sudha](https://linkedin.com/in/pravesh-sudha)
+- 🌐 [Website](https://praveshsudha.com)
+- 📝 [Blog](https://blog.praveshsudha.com)
+- 🐦 [Twitter/x](https://x.com/praveshstwt)
+- 💼 [LinkedIn](https://linkedin.com/in/pravesh-sudha)
 
 ---
 
