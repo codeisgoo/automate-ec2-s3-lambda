@@ -22,7 +22,7 @@ This repo documents my journey of using **Python to power DevOps workflows**, wi
 
 python-for-devops/
 │
-├── automate-aws-resources/       # 🚀 Automate EC2, S3, Lambda with Boto3
+├── automate-ec2-s3-and-lambda/       # 🚀 Automate EC2, S3, Lambda with Boto3
 │   ├── ec2_manager.py
 │   ├── s3_manager.py
 │   ├── lambda_manager.py
@@ -39,7 +39,7 @@ python-for-devops/
 
 ## 📘 Completed Projects
 
-### 🟢 1. [Automate AWS Resource Provisioning (EC2, S3, Lambda)](./automate-aws-resources)
+### 🟢 1. [Automate AWS Resource Provisioning (EC2, S3, Lambda)](./automate-ec2-s3-and-lambda)
 A Python CLI tool that uses **Boto3** to automate AWS operations like:
 - Launching & terminating EC2 instances
 - Creating & managing S3 buckets
