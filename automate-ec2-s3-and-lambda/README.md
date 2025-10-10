@@ -50,7 +50,7 @@ Before running, ensure you have the following:
 3. **AWS CLI configured**  
    ```bash
    aws configure
-````
+    ```
 
 4. **Python 3.8+**
 5. **Installed Dependencies**
