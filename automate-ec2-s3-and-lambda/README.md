@@ -1,8 +1,3 @@
-Here’s a clean, professional `README.md` for your project — **Automate AWS EC2, S3, and Lambda using Boto3 & Python** 👇
-
----
-
-```markdown
 # 🚀 AWS Resource Automation with Boto3 (EC2, S3, Lambda)
 
 This project automates **AWS resource provisioning** — specifically **EC2**, **S3**, and **Lambda** — using **Python and Boto3**.  
