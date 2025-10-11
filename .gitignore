@@ -1,2 +1,6 @@
 automate-ec2-s3-and-lambda/venv
 automate-ec2-s3-and-lambda/__pycache__
+
+cognee-flask/.venv
+cognee-flask/__pycache__
+cognee-flask/.env
